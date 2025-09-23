@@ -8,8 +8,8 @@ function SearchBox({ updateInfo }) {
   const [city, setCity] = useState("");
   const [error, setError] = useState(false);
 
-  const API_URL = "https://api.openweathermap.org/data/2.5/weather";
-  const API_KEY = "c04129e9c5e2a82d63e74c495c8fdc52";
+  const API_URL = "Your API_URL";
+  const API_KEY = "Your API KEY";
 
   // No try/catch here — let the caller handle errors
   const getWeatherInfo = async (q) => {
