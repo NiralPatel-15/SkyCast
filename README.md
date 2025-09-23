@@ -24,7 +24,7 @@ It features a **clean, mobile-friendly UI** that looks great on any device.
 
 ### Prerequisites
 - **Node.js** (v16 or higher)
-- **npm** or **yarn**
+- **npm**
 
 ### Installation
 ```bash
