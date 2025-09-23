@@ -29,8 +29,8 @@ It features a **clean, mobile-friendly UI** that looks great on any device.
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/skycast.git
+git clone https://github.com/NiralPatel-15/skycast.git
 cd skycast
 
 # Install dependencies
-npm install   # or yarn install
+npm install  
